@@ -8,7 +8,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;500;700&family=Outfit:wght@400;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=8">
 </head>
 
 <body>
@@ -107,6 +107,7 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#trailers">Trailers</a></li>
             <li><a href="#reels">Reels</a></li>
+            <li><a href="#graded-works">Graded Works</a></li>
             <li><a href="#posters">Posters</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -116,10 +117,13 @@
     <!-- Hero Section -->
     <section id="hero" class="hero-section">
         <div class="hero-content parallax" data-speed="0.04">
-            <div class="hero-badge fade-in-up">Cinematic Excellence</div>
-            <h1 class="hero-title-new fade-in-up delay-1">SUBHANI BASHA</h1>
+            <!-- Animated Waving Boy Icon -->
+            <div class="waving-boy-container fade-in-up">
+                <img src="waving-boy.gif" alt="Hi!" class="waving-boy-img">
+            </div>
+            <h1 class="hero-title-new fade-in-up">SUBHANI BASHA</h1>
             
-            <div class="hero-roles fade-in-up delay-2">
+            <div class="hero-roles fade-in-up delay-1">
                 <span>Film Maker</span>
                 <span class="dot">•</span>
                 <span>Cinematographer</span>
@@ -127,19 +131,57 @@
                 <span>Editor</span>
             </div>
  
-            <div class="hero-actions fade-in-up delay-3">
-                <a href="#projects" class="btn-primary">Explore Work</a>
-                <a href="https://www.instagram.com/__.bablu.__shaik/" target="_blank" class="btn-secondary">
-                    <img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram">
+            <div class="hero-actions fade-in-up delay-2">
+                <a href="#projects" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H4zm6 4.5 7 4.5-7 4.5V7.5z"/>
+                    </svg>
+                    Explore Work
+                </a>
+                <a href="#reels" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="4" />
+                        <path d="m9 3 3 6" />
+                        <path d="m15 3 3 6" />
+                        <path d="M3 9h18" />
+                        <polygon points="10 13 15 16 10 19 10 13" fill="currentColor" />
+                    </svg>
+                    Reels
+                </a>
+                <a href="#graded-works" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="12" y1="3" x2="12" y2="21"/>
+                        <polyline points="8 10 5 12 8 14"/>
+                        <polyline points="16 10 19 12 16 14"/>
+                    </svg>
+                    Graded Works
+                </a>
+                <a href="#posters" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                    Posters
+                </a>
+                <a href="https://www.instagram.com/__.bablu.__shaik/" target="_blank" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
                     Follow Me
                 </a>
             </div>
         </div>
 
-        <div class="scroll-indicator fade-in-up delay-4">
-            <span>Scroll</span>
-            <div class="line"></div>
-        </div>
+        <a href="#about" class="scroll-indicator fade-in-up delay-4" aria-label="Scroll For More">
+            <span>Scroll For More</span>
+            <div class="scroll-arrow-box">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+        </a>
     </section>
 
     <!-- About Me Section -->
@@ -148,8 +190,7 @@
             <h2>About Me</h2>
             <p class="punchy-bio">
                 Visionary filmmaker and CEO of <a href="https://www.instagram.com/millistudiosofficial/" target="_blank"
-                    style="color: var(--accent); text-decoration: none;"><strong>Milli Studios</strong></a>. 
-                Delivering cinematic excellence from concept to final cut. With 6 projects launched this year (including "Oo Katha"), I bring speed, precision, and 4K quality to every frame.
+                    style="color: var(--accent); text-decoration: none;"><strong>Milli Studios</strong></a> with 2 years of experience and 7 successful projects, Passionate about cinematic storytelling, creativity, and excellence.
             </p>
         </div>
     </section>
@@ -161,7 +202,7 @@
             <div class="skill-pill">Content Writer</div>
             <div class="skill-pill">Cinematographer</div>
             <div class="skill-pill">Reels Editor</div>
-            <div class="skill-pill">4K Editor</div>
+            <div class="skill-pill">SFX Designer</div>
             <div class="skill-pill">Video Editor</div>
         </div>
     </section>
@@ -204,6 +245,18 @@
         <h2 class="section-title">Large Projects</h2>
         <div class="staggered-grid">
             <div class="project-card float-fast">
+                <img src="https://img.youtube.com/vi/jgCFE0okhAg/maxresdefault.jpg" alt="Oriya Pilla">
+                <div class="project-info">
+                    <div class="project-details">
+                        <h3>Oriya Pilla</h3>
+                        <p><strong>Project Type:</strong> Cover Song</p>
+                        <p><strong>Role:</strong> Story - Direction - DOP - Editing</p>
+                    </div>
+                    <a href="https://youtu.be/jgCFE0okhAg?si=CPpMtmcTlZQFnuUY" target="_blank" class="watch-btn">Watch
+                        <span class="arrow">↗</span></a>
+                </div>
+            </div>
+            <div class="project-card float-med offset-down">
                 <img src="https://img.youtube.com/vi/OeNyvRceGE0/maxresdefault.jpg" alt="Oo Katha">
                 <div class="project-info">
                     <div class="project-details">
@@ -215,7 +268,7 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <div class="project-card float-med offset-down">
+            <div class="project-card float-slow">
                 <img src="https://img.youtube.com/vi/w2lclbiT1to/maxresdefault.jpg" alt="Parichyamila">
                 <div class="project-info">
                     <div class="project-details">
@@ -227,7 +280,7 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <div class="project-card float-slow">
+            <div class="project-card float-med offset-down">
                 <img src="https://img.youtube.com/vi/CV5iyEiO7vw/maxresdefault.jpg" alt="Nija Chitra">
                 <div class="project-info">
                     <div class="project-details">
@@ -239,7 +292,7 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <div class="project-card float-med offset-down">
+            <div class="project-card float-fast">
                 <img src="https://img.youtube.com/vi/hmQ3L4D7Kc8/maxresdefault.jpg" alt="Nee Gunde Lona">
                 <div class="project-info">
                     <div class="project-details">
@@ -251,7 +304,7 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <div class="project-card float-fast">
+            <div class="project-card float-slow offset-down">
                 <img src="https://img.youtube.com/vi/nMbnC4PjpGc/maxresdefault.jpg" alt="Oo Priyathama">
                 <div class="project-info">
                     <div class="project-details">
@@ -263,7 +316,7 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <div class="project-card float-slow offset-down">
+            <div class="project-card float-med">
                 <img src="https://img.youtube.com/vi/Rkmh4RY1bzI/maxresdefault.jpg" alt="Sagipoo">
                 <div class="project-info">
                     <div class="project-details">
@@ -306,13 +359,14 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
-            <!-- Trailer 3: Nija Chitra - Trailer -->
+            <!-- Trailer 3: Nee Gunde Lona - Promo -->
             <div class="project-card float-slow">
-                <img src="https://img.youtube.com/vi/5nXRoCT5e0Q/maxresdefault.jpg" alt="Nija Chitra - Trailer">
+                <img src="https://img.youtube.com/vi/5nXRoCT5e0Q/maxresdefault.jpg" alt="Nee Gunde Lona - Promo">
                 <div class="project-info">
                     <div class="project-details">
-                        <h3>Nija Chitra</h3>
-                        <p><strong>Project Type:</strong> Official Trailer</p>
+                        <h3>Nee Gunde Lona</h3>
+                        <p><strong>Project Type:</strong> Cover Song Promo</p>
+                        <p><strong>Role:</strong> DOP - Editing</p>
                     </div>
                     <a href="https://youtu.be/5nXRoCT5e0Q?si=rASDemCagAkZB62r" target="_blank" class="watch-btn">Watch
                         <span class="arrow">↗</span></a>
@@ -330,16 +384,101 @@
                         <span class="arrow">↗</span></a>
                 </div>
             </div>
+            <!-- Trailer 5: Oriya Pilla - Trailer -->
+            <div class="project-card float-fast">
+                <img src="https://img.youtube.com/vi/I_1eKRxFIN0/maxresdefault.jpg" alt="Oriya Pilla - Trailer">
+                <div class="project-info">
+                    <div class="project-details">
+                        <h3>Oriya Pilla</h3>
+                        <p><strong>Project Type:</strong> Official Trailer</p>
+                        <p><strong>Role:</strong> Story - Direction - DOP - Editing</p>
+                    </div>
+                    <a href="https://youtu.be/I_1eKRxFIN0?si=Hq5D7hdqs3-HYxIm" target="_blank" class="watch-btn">Watch
+                        <span class="arrow">↗</span></a>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Reels Section -->
     <section id="reels" class="reels-section">
+        <span id="horizontal-reels"></span>
         <h2 class="section-title">Reels</h2>
         <div class="reels-grid">
+            <!-- 1st position (formerly 2nd reel) -->
             <div class="reel-card">
-                <img src="reel1.jpg.jpg" alt="Reel 1">
-                <a href="https://www.instagram.com/reel/DXjdLD9DNlo/?igsh=MWx5Y3Fkc2dqaTRmOQ==" target="_blank"
+                <img src="reel_thumb_2.png" alt="Reel 2">
+                <a href="https://www.instagram.com/reel/DebkcYOpvq6/?exln=MTRjNDI4Z3FybGs3Zw==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 2nd position (formerly 5th reel) -->
+            <div class="reel-card">
+                <img src="reel_thumb_5.jpg" alt="Reel 5">
+                <a href="https://www.instagram.com/reel/DdwHA9CPVKs/?srtk=MTE5Z3RvZHJ6ejJwag==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 3rd position (formerly 9th reel) -->
+            <div class="reel-card">
+                <img src="reel_thumb_9.png" alt="Reel 9">
+                <a href="https://www.instagram.com/reel/DckLfQIIA2l/?mdxt=MXU5bmRhZDNvam1oOA==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 4th position (formerly 18th reel) -->
+            <div class="reel-card">
+                <img src="reel6.jpg.jpg" alt="Reel 6">
+                <a href="https://www.instagram.com/reel/DWOy-abkk6x/?igsh=MW5qM2h0NXZoejR3MA==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 5th position (formerly 13th reel) -->
+            <div class="reel-card">
+                <img src="reel_thumb_13.png" alt="Reel 13">
+                <a href="https://www.instagram.com/reel/DbOCn-gs14K/?rpxt=MTB3eWV4b3VnbzRwZQ==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- Remaining reels in original relative order -->
+            <div class="reel-card">
+                <img src="reel_thumb_1.png" alt="Reel 1">
+                <a href="https://www.instagram.com/reel/Det5BfCJhuB/?mdxt=cHBxMmYzZDRheDl1" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_3.png" alt="Reel 3">
+                <a href="https://www.instagram.com/reel/DdybM6pzVDm/?obrf=MTRud21mdGxya2xuOA==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_4.png" alt="Reel 4">
+                <a href="https://www.instagram.com/reel/DdvVf3HTYxY/?dlrf=NGgxeWY3eWUyOWx3" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_6.png" alt="Reel 6">
+                <a href="https://www.instagram.com/reel/DdtF90xJuy1/?xtok=bWNmbjU4OGh6bXc0" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_7.png" alt="Reel 7">
+                <a href="https://www.instagram.com/reel/DeVmx4jI4zJ/?obrf=MTk4ODRiN3NhZjlsOQ==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_8.png" alt="Reel 8">
+                <a href="https://www.instagram.com/reel/Dbx_qkmodm0/?mdxt=Z3p5N2wzYmxrOW84" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_10.png" alt="Reel 10">
+                <a href="https://www.instagram.com/reel/Db2CFZaIK6b/?exln=ZDR6MTA5aTF1c2tj" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_11.png" alt="Reel 11">
+                <a href="https://www.instagram.com/reel/DbujVcKJqMD/?cplk=MW5rNmE0cmI5eTI2cw==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="reel-card">
+                <img src="reel_thumb_12.png" alt="Reel 12">
+                <a href="https://www.instagram.com/reel/DbCtV4DT1Ic/?psln=NTVoNDduNGttdml1" target="_blank"
                     class="insta-link-static">View on Instagram</a>
             </div>
             <div class="reel-card">
@@ -363,11 +502,6 @@
                     class="insta-link-static">View on Instagram</a>
             </div>
             <div class="reel-card">
-                <img src="reel6.jpg.jpg" alt="Reel 6">
-                <a href="https://www.instagram.com/reel/DWOy-abkk6x/?igsh=MW5qM2h0NXZoejR3MA==" target="_blank"
-                    class="insta-link-static">View on Instagram</a>
-            </div>
-            <div class="reel-card">
                 <img src="reel7.jpg.jpg" alt="Reel 7">
                 <a href="https://www.instagram.com/reel/DMxZuF8S4d8/?igsh=bWZ2cGl1MmZ1bzMy" target="_blank"
                     class="insta-link-static">View on Instagram</a>
@@ -382,23 +516,171 @@
 
 
 
+
+    <!-- Graded Works: Before / After Comparison Section -->
+    <section id="graded-works" class="graded-section">
+        <h2 class="section-title">Graded Works</h2>
+        <p class="graded-subtitle">Drag the comparing line to view Before (S-Log3) vs After Grade</p>
+        <div class="graded-rows">
+            <div class="graded-grid graded-row-2">
+                <div class="glass-card graded-card">
+                    <div class="compare-container compare-landscape" data-compare style="--compare-pos: 50%;">
+                        <img src="graded_2_after.jpg" alt="After Color Grade 1" class="compare-img compare-img-after" draggable="false">
+                        <img src="graded_1_before.jpg" alt="Before Color Grade 1 (S-Log3)" class="compare-img compare-img-before" draggable="false">
+                        <span class="compare-label compare-label-before">Before</span>
+                        <span class="compare-label compare-label-after">After</span>
+                        <div class="compare-divider" role="slider" tabindex="0" aria-label="Before and after color grade comparison 1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <div class="compare-line"></div>
+                            <div class="compare-handle">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 3 12 9 6"></polyline>
+                                    <polyline points="15 6 21 12 15 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card graded-card">
+                    <div class="compare-container compare-wide" data-compare style="--compare-pos: 50%;">
+                        <img src="graded_5_2_after.jpg" alt="After Color Grade 2" class="compare-img compare-img-after" draggable="false">
+                        <img src="graded_5_1_before.jpg" alt="Before Color Grade 2 (S-Log3)" class="compare-img compare-img-before" draggable="false">
+                        <span class="compare-label compare-label-before">Before</span>
+                        <span class="compare-label compare-label-after">After</span>
+                        <div class="compare-divider" role="slider" tabindex="0" aria-label="Before and after color grade comparison 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <div class="compare-line"></div>
+                            <div class="compare-handle">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 3 12 9 6"></polyline>
+                                    <polyline points="15 6 21 12 15 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="graded-grid graded-row-3">
+                <div class="glass-card graded-card">
+                    <div class="compare-container compare-portrait" data-compare style="--compare-pos: 50%;">
+                        <img src="graded_2_2_after.jpg" alt="After Color Grade 3" class="compare-img compare-img-after" draggable="false">
+                        <img src="graded_2_1_before.jpg" alt="Before Color Grade 3" class="compare-img compare-img-before" draggable="false">
+                        <span class="compare-label compare-label-before">Before</span>
+                        <span class="compare-label compare-label-after">After</span>
+                        <div class="compare-divider" role="slider" tabindex="0" aria-label="Before and after color grade comparison 3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <div class="compare-line"></div>
+                            <div class="compare-handle">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 3 12 9 6"></polyline>
+                                    <polyline points="15 6 21 12 15 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card graded-card">
+                    <div class="compare-container compare-portrait" data-compare style="--compare-pos: 50%;">
+                        <img src="graded_3_2_after.jpg" alt="After Color Grade 4" class="compare-img compare-img-after" draggable="false">
+                        <img src="graded_3_1_before.jpg" alt="Before Color Grade 4" class="compare-img compare-img-before" draggable="false">
+                        <span class="compare-label compare-label-before">Before</span>
+                        <span class="compare-label compare-label-after">After</span>
+                        <div class="compare-divider" role="slider" tabindex="0" aria-label="Before and after color grade comparison 4" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <div class="compare-line"></div>
+                            <div class="compare-handle">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 3 12 9 6"></polyline>
+                                    <polyline points="15 6 21 12 15 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card graded-card">
+                    <div class="compare-container compare-portrait" data-compare style="--compare-pos: 50%;">
+                        <img src="graded_4_2_after.jpg" alt="After Color Grade 5" class="compare-img compare-img-after" draggable="false">
+                        <img src="graded_4_1_before.jpg" alt="Before Color Grade 5" class="compare-img compare-img-before" draggable="false">
+                        <span class="compare-label compare-label-before">Before</span>
+                        <span class="compare-label compare-label-after">After</span>
+                        <div class="compare-divider" role="slider" tabindex="0" aria-label="Before and after color grade comparison 5" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                            <div class="compare-line"></div>
+                            <div class="compare-handle">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="9 18 3 12 9 6"></polyline>
+                                    <polyline points="15 6 21 12 15 18"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Posters: Grid Layout -->
     <section id="posters" class="poster-section">
         <h2 class="section-title">Posters</h2>
         <div class="posters-grid">
+            <!-- 1st position (formerly 6th poster) -->
+            <div class="poster-card">
+                <img src="poster_thumb_6.jpg" alt="Poster 6 - Preminghaa Teaser">
+                <a href="https://www.instagram.com/p/DelpKrAIBYY/?obrf=N3lhNjRvejU0anNq" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 2nd position (formerly 14th poster) -->
+            <div class="poster-card">
+                <img src="poster7.jpg.jpg.jpg" alt="Poster 7">
+                <a href="https://www.instagram.com/p/DHTaEc0ogWN/?igsh=MXF4bG8yaG5zOXkzbQ==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- 3rd position (formerly 8th poster) -->
             <div class="poster-card">
                 <img src="poster1.jpg.jpg" alt="Poster 1">
                 <a href="https://www.instagram.com/p/DUNJJzvCNtD/?igsh=MTR0ZDhkbWlhNTZuaQ==" target="_blank"
                     class="insta-link-static">View on Instagram</a>
             </div>
+            <!-- 4th position (formerly 9th poster) -->
             <div class="poster-card">
                 <img src="poster2.jpg.png" alt="Poster 2">
                 <a href="https://www.instagram.com/p/DN8WImGFc7e/?igsh=bTd6cnBsbG0yaHY4" target="_blank"
                     class="insta-link-static">View on Instagram</a>
             </div>
+            <!-- 5th position (formerly 10th poster) -->
             <div class="poster-card">
                 <img src="poster3.jpg.jpg" alt="Poster 3">
                 <a href="https://www.instagram.com/p/DVyPdSFiFxN/?igsh=MWt5Y21nOHM0d3lvYw==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <!-- Remaining posters in original relative order -->
+            <div class="poster-card">
+                <img src="poster_thumb_1.jpg" alt="Poster 1 - Oriya Pilla Full Video Song">
+                <a href="https://www.instagram.com/p/Db2QMr0om5E/?obrf=YWhqZWw3bzV2OGpn" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="poster-card">
+                <img src="poster_thumb_2.jpg" alt="Poster 2 - Idi Prema Full Song">
+                <a href="https://www.instagram.com/p/Dd5UU91IFyR/?mdxt=MWwyaWU3dDljMWJrdw==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="poster-card">
+                <img src="poster_thumb_3.jpg" alt="Poster 3 - Oriya Pilla Trailer">
+                <a href="https://www.instagram.com/p/Da2hS7Yo_v2/?obrf=MXd5dmlnNWdwbmp6cg==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="poster-card">
+                <img src="poster_thumb_4.jpg" alt="Poster 4 - Idi Prema 1 Day To Go">
+                <a href="https://www.instagram.com/p/Dd6UNAaTM9D/?exln=MXVzc211c3d1bHFmMg==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="poster-card">
+                <img src="poster_thumb_5.jpg" alt="Poster 5 - Preminghaa">
+                <a href="https://www.instagram.com/p/DeHfewfoWzJ/?obrf=MWN2YTBkZTFhYXA5cg==" target="_blank"
+                    class="insta-link-static">View on Instagram</a>
+            </div>
+            <div class="poster-card">
+                <img src="poster_thumb_7.jpg" alt="Poster 7 - Idi Prema Full Video Song">
+                <a href="https://www.instagram.com/p/Dd89xzRIbL0/?srtk=MTk1ajdodDYwMHk0Yg==" target="_blank"
                     class="insta-link-static">View on Instagram</a>
             </div>
             <div class="poster-card">
@@ -414,11 +696,6 @@
             <div class="poster-card">
                 <img src="poster6.jpg.jpg" alt="Poster 6">
                 <a href="https://www.instagram.com/p/DPG0h6sgdGD/?igsh=YndkMjZvNHB6cnYy" target="_blank"
-                    class="insta-link-static">View on Instagram</a>
-            </div>
-            <div class="poster-card">
-                <img src="poster7.jpg.jpg.jpg" alt="Poster 7">
-                <a href="https://www.instagram.com/p/DHTaEc0ogWN/?igsh=MXF4bG8yaG5zOXkzbQ==" target="_blank"
                     class="insta-link-static">View on Instagram</a>
             </div>
             <div class="poster-card">

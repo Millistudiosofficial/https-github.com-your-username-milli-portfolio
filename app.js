@@ -29,7 +29,7 @@ const observer = new IntersectionObserver((entries, observer) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.glass-card, .project-card, .poster-card, .reel-card').forEach(el => {
+document.querySelectorAll('.glass-card, .project-card, .poster-card, .reel-card, .graded-card').forEach(el => {
     el.classList.add('reveal-item');
     observer.observe(el);
 });
@@ -77,4 +77,64 @@ document.querySelectorAll('.nav-links a').forEach(link => {
         hamburger.classList.remove('active');
         navLinks.classList.remove('active');
     });
+});
+
+// Graded Works Before/After Comparison Slider
+document.querySelectorAll('[data-compare]').forEach(container => {
+    const divider = container.querySelector('.compare-divider');
+    let currentPercent = 50;
+    let isDragging = false;
+
+    const setPosition = (percent) => {
+        currentPercent = Math.max(0, Math.min(100, percent));
+        container.style.setProperty('--compare-pos', `${currentPercent}%`);
+        if (divider) {
+            divider.setAttribute('aria-valuenow', String(Math.round(currentPercent)));
+        }
+    };
+
+    const updateFromClientX = (clientX) => {
+        const rect = container.getBoundingClientRect();
+        if (!rect.width) return;
+        const percent = ((clientX - rect.left) / rect.width) * 100;
+        setPosition(percent);
+    };
+
+    container.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        container.classList.add('dragging');
+        if (container.setPointerCapture) {
+            container.setPointerCapture(e.pointerId);
+        }
+        updateFromClientX(e.clientX);
+    });
+
+    container.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        updateFromClientX(e.clientX);
+    });
+
+    const stopDragging = (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        container.classList.remove('dragging');
+        if (e && container.hasPointerCapture && container.hasPointerCapture(e.pointerId)) {
+            container.releasePointerCapture(e.pointerId);
+        }
+    };
+
+    container.addEventListener('pointerup', stopDragging);
+    container.addEventListener('pointercancel', stopDragging);
+
+    if (divider) {
+        divider.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                setPosition(currentPercent - 2);
+            } else if (e.key === 'ArrowRight') {
+                e.preventDefault();
+                setPosition(currentPercent + 2);
+            }
+        });
+    }
 });
